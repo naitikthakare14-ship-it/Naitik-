@@ -1,0 +1,6 @@
+{
+  "name": "FinPath",
+  "description": "Personalised financial education platform for Indian students aged 13-18 to learn money, banking, UPI safety, budgeting, and investing concepts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

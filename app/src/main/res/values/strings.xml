@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FinPath</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_roadmap">My Roadmap</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_profile">Profile</string>
+    <string name="disclaimer_banner">Educational simulation only. FinPath does not provide financial advice, stock tips, or real-money transactions.</string>
+</resources>
